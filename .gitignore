@@ -1,0 +1,39 @@
+## Visual Studio Temp Files
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+*.sln.docstates
+
+## Build Output
+*.obj
+*.pch
+*.pdb
+*.ilk
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.rsp
+*.pgc
+*.pgd
+*.meta
+*.tlog
+
+## Visual C++ Cache
+ipch/
+*.aps
+*.ncb
+*.sdf
+*.opensdf
+*.cachefile
+*.VC.db
+*.VC.opendb
+
+## Others
+Log/
+bin/
+obj/
